@@ -86,10 +86,14 @@ Creates a cloud-free annual median NDVI (Normalized Difference Vegetation Index)
 
 ## Python Scripts
 
-Both scripts need `pandas` and `matplotlib`:
+Both scripts need `pandas` and `matplotlib`: Install them using conda or pip
 
 ```bash
 pip install pandas matplotlib
+```
+or
+```bash
+conda install pandas matplotlib
 ```
 
 They expect the pixel-count CSVs from the Earth Engine scripts to be downloaded from Google Drive into a `PixelCounts/` folder named `DynamicWorld_Pixel_Counts_2016.csv` … `DynamicWorld_Pixel_Counts_2025.csv`.
